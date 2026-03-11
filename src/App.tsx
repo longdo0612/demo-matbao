@@ -1,20 +1,35 @@
-import { Button } from "@/components/ui/button"
+import { Footer } from "./components/custom-components/footer"
+import { Header } from "./components/custom-components/header"
+import { HeroSection } from "./components/custom-components/hero-section"
+import { LogoMarquee } from "./components/custom-components/logo-marquee"
+import { OurServices } from "./components/custom-components/our-services"
+import { OurTeam } from "./components/custom-components/our-team"
+import { WhyChooseUs } from "./components/custom-components/why-choose-us"
 
 export function App() {
   return (
-    <div className="flex min-h-svh p-6">
-      <div className="flex max-w-md min-w-0 flex-col gap-4 text-sm leading-loose">
-        <div>
-          <h1 className="font-medium">Project ready!</h1>
-          <p>You may now add components and start building.</p>
-          <p>We&apos;ve already added the button component for you.</p>
-          <Button className="mt-2">Button</Button>
-        </div>
-        <div className="font-mono text-xs text-muted-foreground">
-          (Press <kbd>d</kbd> to toggle dark mode)
-        </div>
+    <>
+      <div
+        className="relative h-screen w-full bg-cover bg-center bg-no-repeat"
+        style={{ backgroundImage: "url(/truck-hero.jpg)" }}
+      >
+        <div className="absolute inset-0 bg-[#003145]/40" aria-hidden />
+        <Header />
+        <main className="relative z-10 flex h-full w-full items-stretch pt-[8rem]">
+          <HeroSection />
+        </main>
       </div>
-    </div>
+
+      <LogoMarquee />
+
+      <WhyChooseUs />
+
+      <OurServices />
+
+      <OurTeam />
+
+      <Footer />
+    </>
   )
 }
 
